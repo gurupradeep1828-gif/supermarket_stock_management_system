@@ -1,0 +1,16 @@
+# Compiled Java classes
+out/
+*.class
+
+# Local MySQL credentials (never commit real passwords)
+db.properties
+
+# External JDBC driver JARs
+lib/
+
+# IDE and OS files
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
